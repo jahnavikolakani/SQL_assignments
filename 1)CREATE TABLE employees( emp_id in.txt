@@ -1,0 +1,15 @@
+    1)CREATE TABLE employees( emp_id int, emp_name varchar(50), monthly_salary int, bonus_percent int);
+2)insert into products( product_id ,product_name,price,discount,stock_quantity)values( 1,"laptop",80000,5000,20),(2,"smartmobile",65000,2000,30),(3,"smartwatches",10000,500,35),(4,"wachingmachine",35000,1000,40),(5,"smartkeyboards",25000,1500,50),(6,"smarttv",50000,2000,30);
+3)select product_name,(price-5)as sale_price from products;
+4)select product_name,(price*1.10)as sale_price from products;
+5) insert into employees( emp_id,emp_name,monthly_salary,bonus_percent) values(  1,"Jahnavi",25000,20), (2,"Hari",45000,15), (3,"priya",50000,20),  (4,"Janu",65000,10), (5,"veena",30000,25);
+6)alter table employees add column annual_salary int;
+7)select monthly_salary,(monthly_salary*12) as annual_salary from employees;
+8)select bonus_percent,(monthly_salary/100) as monthly_salary
+                                             -> from employees;
+9)select bonus_percent,monthly_salary*(bonus_percent/100) as monthly_salary from employees;
+10) select emp_name,(emp_id%2) as remainder from employees;
+11)select product_name,(stock_quantity/4) as remainder from products;
+12) select product_name,(price-2) as remainder from products;
+13)select emp_name,(monthly_salary+200) as remainder from employees;
+14)select product_name,((price*50)-100) as remainder from products;s
